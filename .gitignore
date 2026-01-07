@@ -1,0 +1,17 @@
+# 보안 파일 (절대 업로드 금지)
+keys/
+*.json
+.env
+
+# 파이썬 및 장고 임시 파일
+__pycache__/
+*.py[cod]
+virenv/
+db.sqlite3
+
+# 가상환경
+venv/
+.venv/
+
+# 테스트용 파일
+test.jpg
